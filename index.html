@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JOBHUNT — Remote Work Board</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=IBM+Plex+Mono:wght@400;500&family=Barlow:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div>
+    <h1>JOB<span>HUNT</span></h1>
+    <p class="sub">Remote Work Board — Est. 2024</p>
+  </div>
+  <div class="stats">
+    <p>Source: Remotive API</p>
+    <p>Remote Only</p>
+    <p id="today-date"></p>
+  </div>
+</header>
+
+<section class="search-section">
+  <input type="text" id="jobInput" placeholder="Search jobs...">
+  <button id="searchBtn">Find Jobs</button>
+</section>
+
+<section class="results-section">
+  <div id="status-bar">Search above to find remote jobs</div>
+  <div id="job-list"></div>
+</section>
+
+<footer>
+  <p>All listings via Remotive API</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
